@@ -13,7 +13,7 @@ Bacharel em Sistemas de Informação (Anhanguera, 2026).
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| **[Commander 500](https://github.com/opedroasa/commander-500)** · [site no ar](https://fantasy500.vercel.app) | Sistema da liga de Magic: The Gathering de uma loja: sorteio de mesas, timer ao vivo, ranking e estatísticas de comandantes. Mais de 100 testes e deploy automático. | .NET 9 · EF Core · PostgreSQL · React 19 · TypeScript · Tailwind · Docker · xUnit |
+| **[Commander 500](https://github.com/opedroasa/commander-500)** · [site no ar](https://fantasy500.pages.dev) | Sistema da liga de Magic: The Gathering de uma loja: sorteio de mesas, timer ao vivo, ranking e estatísticas de comandantes. Mais de 100 testes e deploy automático. | .NET 9 · EF Core · PostgreSQL · React 19 · TypeScript · Tailwind · Docker · xUnit |
 | **[Pão Fresquim](https://github.com/opedroasa/paofresquim-frontend)** ([API](https://github.com/opedroasa/paofresquim-backend)) | Sistema de gestão para padaria com PDV, estoque, fiado, relatórios e dashboard. Projeto interdisciplinar em que fui **gerente de projeto** de uma turma de 9 pessoas. | Java · Spring Boot · JPA · PostgreSQL · React · Recharts |
 
 ---
